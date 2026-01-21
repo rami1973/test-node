@@ -1,0 +1,6 @@
+sudo: required
+services:
+ - docker
+script:
+ - docker build -t rami1973/node .
+ - docker images rami1973/node  
